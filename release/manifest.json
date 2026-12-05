@@ -1,0 +1,19 @@
+{
+  "channel": "release",
+  "createdAt": "2026-12-05T10:07:39.065Z",
+  "bundle": {
+    "id": "20261205100739041",
+    "version": "0.1.13",
+    "sha256": "ec1fb7565dba901fa9a806281a5abc19ae15fd5ee263165cd619875a95f0ccc8",
+    "size": 69979,
+    "file": "bundles/20261205100739041.zip",
+    "minNative": 3
+  },
+  "apk": {
+    "versionCode": 3,
+    "versionName": "0.1.13",
+    "sha256": "27a9732352b1d45ebe4951b763d0613b5956c9bb8067472461c0163946611340",
+    "size": 3509080,
+    "file": "lefil-3.apk"
+  }
+}
