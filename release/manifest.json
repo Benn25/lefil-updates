@@ -1,19 +1,19 @@
 {
   "channel": "release",
-  "createdAt": "2026-12-13T10:33:05.734Z",
+  "createdAt": "2026-12-13T10:39:46.506Z",
   "bundle": {
-    "id": "20261213103305692",
-    "version": "0.1.80",
-    "sha256": "f81807a4ecd03727ef46c5f2faf525fa2552c7363c174bc2412ec4fe98cce3a9",
-    "size": 144581,
-    "file": "bundles/20261213103305692.zip",
+    "id": "20261213103946466",
+    "version": "0.1.81",
+    "sha256": "e5c1a92fd75f87de69ead115a75d2b748c02ff5e9ad1ea1560ae19826ff6c71e",
+    "size": 145054,
+    "file": "bundles/20261213103946466.zip",
     "minNative": 3
   },
   "apk": {
-    "versionCode": 3,
-    "versionName": "0.1.13",
-    "sha256": "27a9732352b1d45ebe4951b763d0613b5956c9bb8067472461c0163946611340",
-    "size": 3509080,
-    "file": "lefil-3.apk"
+    "versionCode": 4,
+    "versionName": "0.1.81",
+    "sha256": "c25afb6a7662a23c6b9e7f7313a62f6a75e16a13326ecb90da4b4fc47fe5923c",
+    "size": 3582316,
+    "file": "lefil-4.apk"
   }
 }
