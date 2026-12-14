@@ -1,12 +1,12 @@
 {
   "channel": "release",
-  "createdAt": "2026-12-13T10:39:46.506Z",
+  "createdAt": "2026-12-14T14:22:45.720Z",
   "bundle": {
-    "id": "20261213103946466",
-    "version": "0.1.81",
-    "sha256": "e5c1a92fd75f87de69ead115a75d2b748c02ff5e9ad1ea1560ae19826ff6c71e",
-    "size": 145054,
-    "file": "bundles/20261213103946466.zip",
+    "id": "20261214142245677",
+    "version": "0.1.82",
+    "sha256": "178cbe3cd3030ef009f127088af48c59bd32e80cf842adf46c70f074ba1d606d",
+    "size": 145712,
+    "file": "bundles/20261214142245677.zip",
     "minNative": 3
   },
   "apk": {
